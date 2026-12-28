@@ -1,0 +1,255 @@
+[
+ {
+  "input": "res://source/motion_v2/ground_walk.png",
+  "cols": 4,
+  "rows": 2,
+  "threshold": 135,
+  "strips": [
+   {
+    "output": "res://art/motion_v2/forward.png",
+    "frames": [
+     {
+      "i": 0,
+      "height": 216,
+      "anchor": 0.6229
+     },
+     {
+      "i": 1,
+      "height": 219,
+      "anchor": 0.61386
+     },
+     {
+      "i": 2,
+      "height": 216,
+      "anchor": 0.66892
+     },
+     {
+      "i": 3,
+      "height": 224,
+      "anchor": 0.61695
+     }
+    ],
+    "preview": "res://.local/motion/ground_forward_qa.png"
+   },
+   {
+    "output": "res://art/motion_v2/backward.png",
+    "frames": [
+     {
+      "i": 4,
+      "height": 217,
+      "anchor": 0.65079
+     },
+     {
+      "i": 5,
+      "height": 220,
+      "anchor": 0.63231
+     },
+     {
+      "i": 6,
+      "height": 217,
+      "anchor": 0.74854
+     },
+     {
+      "i": 7,
+      "height": 224,
+      "anchor": 0.75088
+     }
+    ],
+    "preview": "res://.local/motion/ground_backward_qa.png"
+   }
+  ],
+  "source": {
+   "kind": "Codex image_gen",
+   "references": [
+    "res://source/standing_reference.png",
+    "res://source/reference.png"
+   ],
+   "prompt": "A single transparent pixel-art animation SPRITE SHEET for a 2D side-scrolling fighting game. Edit only poses of the supplied same character (two sizes of one model sheet). Preserve EXACTLY the original arcade pixel art, chunky dark navy outlines, crisp cel-shading with hard pixel clusters, large head (~2.5 heads tall including hair), determined small mouth, blue iris, white maid headband, curved loop of hair at top, blue side bow, dark royal blue waist-length hair curled with cyan tips and ONE small whale tail fluke behind the hair, navy long sleeves, naked clenched hands with white ruffled cuffs, gold bow accents, bell skirt, white apron bearing a small blue whale, white knee socks with ribbons, dark Mary Jane shoes. No other changes to face, identity, camera, proportions, palette, costume. Transparent EMPTY background, NO GROUND OR SHADOW. No VFX, no lines, no motion streaks, no typography, guides, gridlines, numbers or labels. Draw each entire figure down to shoes, top curl and flukes, leaving clear empty padding, at least 10% of each cell on all sides, no touching figures, one character per cell, no clipping. Same camera distance, level baseline in each row. Each pose must be DISTINCT and logically in between the previous and next. Wide landscape 2:1 canvas EXACTLY 8 full-body figures arranged in TWO perfectly aligned ROWS of FOUR COLUMNS. All eight look to the RIGHT at their opponent with 3/4 body just like reference, both fists raised in fighting guard, even when moving backwards. This is an animated fighting-game shuffle with changing distance between legs and shifting shoulder line, NOT running. Top row = one four-frame STEP FORWARD to screen right: 1 weight sinks into rear leg, knees bent, front shoe starting to lift. 2 lead foot reaches out to right heel down in a wide stance, rear foot pushing ground. 3 weight shifts over lead bent front knee, rear heel lifting, body leaning in. 4 rear foot glides near front heel for a narrow high stance, hair lags and swings. Bottom row = four distinct STEP BACK poses retreating while still facing the opponent on screen RIGHT: 1 leans back bringing guard in, slightly lifts rear boot while planted front leg bends. 2 slides rear foot far left, now wide leg stance and upper torso leaning back, hands protecting face. 3 hips sink close to left foot as front shoe is lifting and right leg is extended. 4 brings feet close in narrow guard, rises and settles. Change the stance and arm angles visibly between cells. Hair, tail, skirt follow with secondary movement. Keep the same head size even when crouched."
+  }
+ },
+ {
+  "input": "res://source/motion_v2/ground_run.png",
+  "cols": 4,
+  "rows": 2,
+  "threshold": 135,
+  "strips": [
+   {
+    "output": "res://art/motion_v2/run.png",
+    "frames": [
+     {
+      "i": 0,
+      "height": 211,
+      "anchor": 0.66864
+     },
+     {
+      "i": 1,
+      "height": 206,
+      "anchor": 0.55325
+     },
+     {
+      "i": 2,
+      "height": 211,
+      "anchor": 0.625
+     },
+     {
+      "i": 3,
+      "height": 190,
+      "anchor": 0.59026,
+      "dy": -25
+     },
+     {
+      "i": 4,
+      "height": 211,
+      "anchor": 0.66193
+     },
+     {
+      "i": 5,
+      "height": 206,
+      "anchor": 0.52454
+     },
+     {
+      "i": 6,
+      "height": 211,
+      "anchor": 0.61585
+     },
+     {
+      "i": 7,
+      "height": 186,
+      "anchor": 0.56164,
+      "dy": -29
+     }
+    ],
+    "preview": "res://.local/motion/ground_run_qa.png"
+   }
+  ],
+  "source": {
+   "kind": "Codex image_gen",
+   "references": [
+    "res://source/standing_reference.png",
+    "res://source/reference.png"
+   ],
+   "prompt": "A single transparent pixel-art animation SPRITE SHEET for a 2D side-scrolling fighting game. Edit only poses of the supplied same character (two sizes of one model sheet). Preserve EXACTLY the original arcade pixel art, chunky dark navy outlines, crisp cel-shading with hard pixel clusters, large head (~2.5 heads tall including hair), determined small mouth, blue iris, white maid headband, curved loop of hair at top, blue side bow, dark royal blue waist-length hair curled with cyan tips and ONE small whale tail fluke behind the hair, navy long sleeves, naked clenched hands with white ruffled cuffs, gold bow accents, bell skirt, white apron bearing a small blue whale, white knee socks with ribbons, dark Mary Jane shoes. No other changes to face, identity, camera, proportions, palette, costume. Transparent EMPTY background, NO GROUND OR SHADOW. No VFX, no lines, no motion streaks, no typography, guides, gridlines, numbers or labels. Draw each entire figure down to shoes, top curl and flukes, leaving clear empty padding, at least 10% of each cell on all sides, no touching figures, one character per cell, no clipping. Same camera distance, level baseline in each row. Each pose must be DISTINCT and logically in between the previous and next. Wide landscape 2:1 canvas EXACTLY 8 full-body figures arranged in TWO perfectly aligned ROWS of FOUR COLUMNS with plenty of transparent space between characters. These are EIGHT KEYFRAMES of one complete fast fighting-game sprint cycle running to the RIGHT. Slightly turned toward camera but gaze and movement always screen right. Torso leans forward, closed fists pumping, knees lift high and heel kicks up behind during up-phase; the long hair with one small whale fluke streams back to screen LEFT and undulates like fabric. 1 near leg stretched forward heel contact, far leg stretched behind toe pushes off, far arm punches upward in front. 2 near leg supports bent, body sinks and rear leg bent up behind. 3 passing pose feet close together as far knee comes up and near arm swings forward. 4 first FLIGHT pose long wide split stride far knee high in front, near leg stretched far behind, both feet off ground. Bottom row continues. 5 far foot long stride contact forward, near toe pushing off behind, near fist forward. 6 weight on far leg body dips with near heel kicking up behind. 7 feet pass as near knee comes forward high, near elbow back. 8 second FLIGHT pose stretched out near leg far ahead and far leg stretched behind, far fist forward. Ensure strong contrast of legs OPEN and TOGETHER. Each sprite is running actively with visible alternating arms and legs, no repeat poses."
+  }
+ },
+ {
+  "input": "res://source/motion_v2/ground_turn.png",
+  "cols": 4,
+  "rows": 3,
+  "threshold": 135,
+  "strips": [
+   {
+    "output": "res://art/motion_v2/brake.png",
+    "frames": [
+     {
+      "i": 0,
+      "height": 191,
+      "anchor": 0.48485
+     },
+     {
+      "i": 8,
+      "height": 207,
+      "anchor": 0.625
+     },
+     {
+      "i": 1,
+      "height": 211,
+      "anchor": 0.54545
+     },
+     {
+      "i": 2,
+      "height": 184,
+      "anchor": 0.55
+     },
+     {
+      "i": 4,
+      "height": 216,
+      "anchor": 0.57207
+     },
+     {
+      "i": 3,
+      "height": 224,
+      "anchor": 0.58744
+     }
+    ],
+    "preview": "res://.local/motion/ground_brake_qa.png"
+   },
+   {
+    "output": "res://art/motion_v2/turn.png",
+    "frames": [
+     {
+      "i": 4,
+      "height": 222,
+      "anchor": 0.55856
+     },
+     {
+      "i": 5,
+      "height": 219,
+      "anchor": 0.59833
+     },
+     {
+      "i": 6,
+      "height": 218,
+      "anchor": 0.51667
+     },
+     {
+      "i": 5,
+      "height": 219,
+      "anchor": 0.59833,
+      "flip": true
+     },
+     {
+      "i": 7,
+      "height": 222,
+      "anchor": 0.39095
+     }
+    ],
+    "preview": "res://.local/motion/ground_turn_qa.png"
+   },
+   {
+    "output": "res://art/motion_v2/pivot.png",
+    "frames": [
+     {
+      "i": 0,
+      "height": 191,
+      "anchor": 0.48485
+     },
+     {
+      "i": 8,
+      "height": 206,
+      "anchor": 0.60855
+     },
+     {
+      "i": 9,
+      "height": 190,
+      "anchor": 0.51546
+     },
+     {
+      "i": 10,
+      "height": 185,
+      "anchor": 0.57708
+     },
+     {
+      "i": 11,
+      "height": 194,
+      "anchor": 0.56766
+     },
+     {
+      "i": 0,
+      "height": 191,
+      "anchor": 0.48485,
+      "flip": true
+     }
+    ],
+    "preview": "res://.local/motion/ground_pivot_qa.png"
+   }
+  ],
+  "source": {
+   "kind": "Codex image_gen",
+   "references": [
+    "res://source/standing_reference.png",
+    "res://source/reference.png"
+   ],
+   "prompt": "A single transparent pixel-art animation SPRITE SHEET for a 2D side-scrolling fighting game. Edit only poses of the supplied same character (two sizes of one model sheet). Preserve EXACTLY the original arcade pixel art, chunky dark navy outlines, crisp cel-shading with hard pixel clusters, large head (~2.5 heads tall including hair), determined small mouth, blue iris, white maid headband, curved loop of hair at top, blue side bow, dark royal blue waist-length hair curled with cyan tips and ONE small whale tail fluke behind the hair, navy long sleeves, naked clenched hands with white ruffled cuffs, gold bow accents, bell skirt, white apron bearing a small blue whale, white knee socks with ribbons, dark Mary Jane shoes. No other changes to face, identity, camera, proportions, palette, costume. Transparent EMPTY background, NO GROUND OR SHADOW. No VFX, no lines, no motion streaks, no typography, guides, gridlines, numbers or labels. Draw each entire figure down to shoes, top curl and flukes, leaving clear empty padding, at least 10% of each cell on all sides, no touching figures, one character per cell, no clipping. Same camera distance, level baseline in each row. Each pose must be DISTINCT and logically in between the previous and next. Landscape 4:3 sheet EXACTLY TWELVE characters, in THREE ROWS OF FOUR, with clear gutters between all. These are three different actions, changing facing direction as instructed. TOP ROW: four poses braking after running RIGHT, all looking RIGHT. 1 lunges forward, low with forward lean, hair streams behind to left. 2 skids, right foot extends far to the right heel first, torso leans BACK visibly to the left, knees bent, arms spread for balance; hair swings towards right. 3 settles in deep crouched low bracing guard, both knees bent, facing right. 4 recovers upright boxing guard like reference. MIDDLE ROW one TURN IN PLACE sequence: 1 fighting guard facing RIGHT, 2 looking slightly to the right of camera with torso square to viewer and fists up, 3 facing directly at VIEWER with two blue eyes symmetric, wide stance and fists raised, 4 facing LEFT boxing guard, hair trails to right, eyes look LEFT. BOTTOM ROW: dynamic low TURN FROM SPRINT pivot maneuver to reverse direction. 1 facing right, braces sharply with bent knee and opposite foot sliding right, body leans back; 2 crouched deep with both knees bent, facing VIEWER with arms out for balance and hair swishing; 3 turned to face LEFT in low crouching lunge ready to run left, arms preparing to drive; 4 pushes off into a fast sprint facing LEFT, hair streams to right. Center each sprite within its cell. Keep head size consistent as poses get low."
+  }
+ }
+]

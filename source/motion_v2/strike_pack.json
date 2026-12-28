@@ -1,0 +1,723 @@
+[
+  {
+    "input": "res://source/motion_v2/strike_fists.png",
+    "cols": 3,
+    "rows": 4,
+    "threshold": 145,
+    "report": "res://.local/motion/strike_fists.json",
+    "source": {
+      "kind": "Codex image_gen",
+      "references": [
+        "res://source/standing_reference.png",
+        "res://source/reference.png"
+      ],
+      "prompt": "A single transparent pixel-art animation SPRITE SHEET for a 2D side-scrolling fighting game. Edit only poses of the supplied same character (two sizes of one model sheet). Preserve EXACTLY the original arcade pixel art, chunky dark navy outlines, crisp cel-shading with hard pixel clusters, large head (~2.5 heads tall including hair), determined small mouth, blue iris, white maid headband, curved loop of hair at top, blue side bow, dark royal blue waist-length hair curled with cyan tips and ONE small whale tail fluke behind the hair, navy long sleeves, bare clenched hands with white ruffled cuffs, gold bow accents, bell skirt, white apron bearing a small blue whale, white knee socks with ribbons, dark Mary Jane shoes. No other changes to face, identity, camera, proportions, palette, costume. Transparent EMPTY background, NO GROUND OR SHADOW. No VFX, no lines, no motion streaks, no typography, guides, gridlines, numbers or labels. Draw each fully dressed athlete, wear matching dark opaque athletic shorts under skirt for martial arts; no visible underwear. Draw each entire figure down to shoes, top curl and flukes, leaving clear empty padding, at least 10% of each cell on all sides, no touching figures, one character per cell, no clipping. Same camera distance, level baseline in each row. Each pose must be DISTINCT and logically in between the previous and next. Orthographic 2D side-view at eye level, character facing and attacking a target OFF THE RIGHT edge of screen. Strongly dynamic poses, different shoulder and leg angles. At least one shoe PLANTED ON THE GROUND in every single pose. Velocities should be particularly clear from the weight shift of hips, shoulders, planted rear foot, follow-through of curls and skirt and tail. In all contact poses show the entire extended limb fully, attacking to the RIGHT, and draw the fist or shoe with a crisp silhouette as the furthest-right thing in that cell. Do not include target or opponent, only the single reference fighter once per cell. Portrait 3:4 SHEET OF EXACTLY 12 SPRITES in a regular grid with THREE COLUMNS by FOUR ROWS. Each row is 3 separate poses. Same horizontal spacing, consistent large gutter of clear alpha between sprites. The four rows animate two moves. FIRST pose in rows TWO and FOUR is the crucial extended ATTACK CONTACT FRAME with the attacker's weight shifted strongly forward. ROW 1: preparing a fast lead hand jab. #1 ready stance as in reference, #2 fist tucked in beside cheek, rear hand protects chin, front foot is lifting a little, #3 short shuffle forward as lead elbow begins to unfold. ROW 2: #4 JAB CONTACT! Farther-from-camera arm fully extended dead straight to the right, fist striking horizontally at shoulder level, lean into it, other hand in guard. #5 arm rapidly bends to retract from jab, #6 both hands back in relaxed guard. \nROW 3: preparing a much longer, forceful rear straight. #7 one foot draws back, #8 coils away into a low crouch with rear fist at waist and knees loaded, #9 rear foot pushes off and hips twist sharply, near arm comes forward. ROW 4: #10 REAR CROSS CONTACT! Huge rightward lunge. Nearer-to-camera arm punches straight out horizontally to the far right, parallel to floor with knuckles at shoulder level. Rear heel lifts, front knee bent. Keep arm stretched to its full reach! #11 retracting that fist halfway and winding hips back, #12 returns to original fighting guard."
+    },
+    "contact_sheet": {
+      "source": "res://source/motion_v2/strike_contacts.png",
+      "prompt": "A single transparent pixel-art animation SPRITE SHEET for a 2D side-scrolling fighting game. Edit only poses of the supplied same character (two sizes of one model sheet). Preserve EXACTLY the original arcade pixel art, chunky dark navy outlines, crisp cel-shading with hard pixel clusters, large head (~2.5 heads tall including hair), determined small mouth, blue iris, white maid headband, curved loop of hair at top, blue side bow, dark royal blue waist-length hair curled with cyan tips and ONE small whale tail fluke behind the hair, navy long sleeves, bare clenched hands with white ruffled cuffs, gold bow accents, bell skirt, white apron bearing a small blue whale, white knee socks with ribbons, dark Mary Jane shoes. No other changes to face, identity, camera, proportions, palette, costume. Transparent EMPTY background, NO GROUND OR SHADOW. No VFX, no lines, no motion streaks, no typography, guides, gridlines, numbers or labels. Draw each fully dressed athlete, wear matching dark opaque athletic shorts under skirt for martial arts; no visible underwear. Draw each entire figure down to shoes, top curl and flukes, leaving clear empty padding, at least 10% of each cell on all sides, no touching figures, one character per cell, no clipping. Same camera distance, level baseline in each row. Each pose must be DISTINCT and logically in between the previous and next. Orthographic 2D side-view at eye level, character facing and attacking a target OFF THE RIGHT edge of screen. Strongly dynamic poses, different shoulder and leg angles. At least one shoe PLANTED ON THE GROUND in every single pose. Velocities should be particularly clear from the weight shift of hips, shoulders, planted rear foot, follow-through of curls and skirt and tail. In all contact poses show the entire extended limb fully, attacking to the RIGHT, and draw the fist or shoe with a crisp silhouette as the furthest-right thing in that cell. Do not include target or opponent, only the single reference fighter once per cell. A square contact-pose study of 9 DIFFERENT powerful fully extended strikes. 3 COLUMNS, 3 ROWS. Every single cell shows a PEAK CONTACT strike, the attacking fist or foot extended to the extreme right edge, never a passive guard or preparation. Strong front-to-back split stance, lean weight toward an opponent on the right. Keep all bodies entirely in their cell with transparent gutters. Draw a different strike per cell, silhouette completely readable.\nROW ONE: #1 A long straight jab punch fully stretched horizontally right with near fist held tightly at her jaw, front arm punches at CHIN height; #2 Rear power straight extended to RIGHT, near fist is directly in line with her NOSE, forward knee bent, back leg straight; #3 A wide swinging punch finishes with the right fist HIGHER THAN HER EYES to screen RIGHT, arm fully extended UPWARD diagonally, leaning forward, feet wide apart and long hair whipping behind to left.\nROW TWO: #4 A high frontal snap kick with shoe at EYEBROW height, leg straight, back foot planted, shoulders turned toward viewer. #5 Dynamic kick very HIGH WITH SHOE ABOVE HER HEAD, leg fully straight, supporting foot pivoted, hair flying left. #6 SPINNING KICK seen from three-quarter BACK, eyes looking over shoulder to right, kicks far out and UP diagonally right with boot extended AT EYE HEIGHT and long hair in an arc, second boot planted on ground. \nROW THREE: #7 Powerful low straight right punch, front leg bent, stomping forward into a long low stance, torso tilted forward, fist level with shoulder. #8 Rear arm powerful rightward straight punching through at her chin height, feet spread well apart, back knee straight and front knee bent. #9 A different SPINNING HIGH KICK, shows her back, face turned right, knee straight, raised kicking boot extended to the upper right corner of cell with toe ABOVE HEAD LEVEL and long flying blue hair. All athletic, modest costume, focus is martial arts action. No effects or trails."
+    },
+    "strips": [
+      {
+        "impact": {
+          "frame": 3,
+          "x": 329,
+          "y": 140,
+          "shift": 0
+        },
+        "output": "res://art/motion_v2/jab.png",
+        "preview": "res://.local/motion/strike_jab_qa.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 224,
+            "anchor": 0.6018,
+            "dx": 1
+          },
+          {
+            "i": 1,
+            "height": 222,
+            "anchor": 0.5978,
+            "dx": 1
+          },
+          {
+            "i": 2,
+            "height": 221,
+            "anchor": 0.5195,
+            "dx": 6
+          },
+          {
+            "i": 3,
+            "height": 225,
+            "anchor": 0.30265,
+            "dx": 0
+          },
+          {
+            "i": 4,
+            "height": 222,
+            "anchor": 0.4915,
+            "dx": 7
+          },
+          {
+            "i": 5,
+            "height": 224,
+            "anchor": 0.6167,
+            "dx": 0
+          }
+        ]
+      },
+      {
+        "impact": {
+          "frame": 3,
+          "x": 344,
+          "y": 131,
+          "shift": 0
+        },
+        "output": "res://art/motion_v2/straight.png",
+        "preview": "res://.local/motion/strike_straight_qa.png",
+        "frames": [
+          {
+            "i": 6,
+            "height": 220,
+            "anchor": 0.5359,
+            "dx": 0
+          },
+          {
+            "i": 7,
+            "height": 206,
+            "anchor": 0.5282,
+            "dx": -6
+          },
+          {
+            "i": 8,
+            "height": 215,
+            "anchor": 0.4854,
+            "dx": 10
+          },
+          {
+            "i": 9,
+            "contact": 1,
+            "height": 224,
+            "anchor": 0.31828,
+            "dx": 0
+          },
+          {
+            "i": 10,
+            "height": 217,
+            "anchor": 0.5081,
+            "dx": 9
+          },
+          {
+            "i": 11,
+            "height": 224,
+            "anchor": 0.5862,
+            "dx": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": "res://source/motion_v2/strike_hooks.png",
+    "cols": 3,
+    "rows": 4,
+    "threshold": 145,
+    "report": "res://.local/motion/strike_hooks.json",
+    "source": {
+      "kind": "Codex image_gen",
+      "references": [
+        "res://source/standing_reference.png",
+        "res://source/reference.png"
+      ],
+      "prompt": "A single transparent pixel-art animation SPRITE SHEET for a 2D side-scrolling fighting game. Edit only poses of the supplied same character (two sizes of one model sheet). Preserve EXACTLY the original arcade pixel art, chunky dark navy outlines, crisp cel-shading with hard pixel clusters, large head (~2.5 heads tall including hair), determined small mouth, blue iris, white maid headband, curved loop of hair at top, blue side bow, dark royal blue waist-length hair curled with cyan tips and ONE small whale tail fluke behind the hair, navy long sleeves, bare clenched hands with white ruffled cuffs, gold bow accents, bell skirt, white apron bearing a small blue whale, white knee socks with ribbons, dark Mary Jane shoes. No other changes to face, identity, camera, proportions, palette, costume. Transparent EMPTY background, NO GROUND OR SHADOW. No VFX, no lines, no motion streaks, no typography, guides, gridlines, numbers or labels. Draw each fully dressed athlete, wear matching dark opaque athletic shorts under skirt for martial arts; no visible underwear. Draw each entire figure down to shoes, top curl and flukes, leaving clear empty padding, at least 10% of each cell on all sides, no touching figures, one character per cell, no clipping. Same camera distance, level baseline in each row. Each pose must be DISTINCT and logically in between the previous and next. Orthographic 2D side-view at eye level, character facing and attacking a target OFF THE RIGHT edge of screen. Strongly dynamic poses, different shoulder and leg angles. At least one shoe PLANTED ON THE GROUND in every single pose. Velocities should be particularly clear from the weight shift of hips, shoulders, planted rear foot, follow-through of curls and skirt and tail. In all contact poses show the entire extended limb fully, attacking to the RIGHT, and draw the fist or shoe with a crisp silhouette as the furthest-right thing in that cell. Do not include target or opponent, only the single reference fighter once per cell. Portrait 3:4 SHEET OF EXACTLY 12 SPRITES in a regular grid with THREE COLUMNS by FOUR ROWS. Each row is 3 separate poses. Same horizontal spacing, consistent large gutter of clear alpha between sprites. The four rows animate two moves. FIRST pose in rows TWO and FOUR is the crucial extended ATTACK CONTACT FRAME with the attacker's weight shifted strongly forward. ROW 1: preparing a wide horizontal overhand swing punch. #1 raised guard as reference, #2 coils torso back, opens shoulder so rear fist swings far behind her to the LEFT, #3 pushes forward, right shoulder swings round, fist comes up at head height.\nROW 2: #4 MASSIVE SWING PUNCH CONTACT! Very long lunge, rear leg straight, front knee bent, full extension to an opponent off-screen RIGHT. Near fist is far right at the level of the chin, arm is almost straight extended to right. Fist is clearly separated from her face. #5 follows through with elbow leading and torso bending low in recovery, #6 squares back to ready guard.\nROW 3: tight, low, CLOSE-RANGE BODY HOOK. #7 stance narrows, #8 compresses low bundling back fist to the ribs and elbow cocked, #9 drives from ground turning hips upward and forward. ROW 4: #10 BODY HOOK CONTACT! Powerful bent-arm short hook drives to RIGHT into opponent's ribs; the elbow remains clearly bent like an L, closed fist well forward at level of her lower chest, fist palm points UP. #11 twists back and tucks hand back close to body, #12 settles in alert ready guard."
+    },
+    "strips": [
+      {
+        "impact": {
+          "frame": 3,
+          "x": 357,
+          "y": 114,
+          "shift": 0
+        },
+        "output": "res://art/motion_v2/swing.png",
+        "preview": "res://.local/motion/strike_swing_qa.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 224,
+            "anchor": 0.6067,
+            "dx": 0
+          },
+          {
+            "i": 1,
+            "height": 216,
+            "anchor": 0.5575,
+            "dx": -3
+          },
+          {
+            "i": 2,
+            "height": 213,
+            "anchor": 0.5405,
+            "dx": 14
+          },
+          {
+            "i": 3,
+            "contact": 2,
+            "height": 212,
+            "anchor": 0.19324,
+            "dx": 0
+          },
+          {
+            "i": 4,
+            "height": 206,
+            "anchor": 0.4507,
+            "dx": 17
+          },
+          {
+            "i": 5,
+            "height": 224,
+            "anchor": 0.6034,
+            "dx": 0
+          }
+        ]
+      },
+      {
+        "impact": {
+          "frame": 3,
+          "x": 288,
+          "y": 153,
+          "shift": 0
+        },
+        "output": "res://art/motion_v2/hook.png",
+        "preview": "res://.local/motion/strike_hook_qa.png",
+        "frames": [
+          {
+            "i": 6,
+            "height": 222,
+            "anchor": 0.6372,
+            "dx": 0
+          },
+          {
+            "i": 7,
+            "height": 201,
+            "anchor": 0.5517,
+            "dx": -3
+          },
+          {
+            "i": 8,
+            "height": 205,
+            "anchor": 0.5207,
+            "dx": 3
+          },
+          {
+            "i": 9,
+            "height": 208,
+            "anchor": 0.42235,
+            "dx": 0
+          },
+          {
+            "i": 10,
+            "height": 211,
+            "anchor": 0.552,
+            "dx": 5
+          },
+          {
+            "i": 11,
+            "height": 224,
+            "anchor": 0.6088,
+            "dx": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": "res://source/motion_v2/strike_kicks.png",
+    "cols": 3,
+    "rows": 4,
+    "threshold": 145,
+    "report": "res://.local/motion/strike_kicks.json",
+    "source": {
+      "kind": "Codex image_gen",
+      "references": [
+        "res://source/standing_reference.png",
+        "res://source/reference.png"
+      ],
+      "prompt": "A single transparent pixel-art animation SPRITE SHEET for a 2D side-scrolling fighting game. Edit only poses of the supplied same character (two sizes of one model sheet). Preserve EXACTLY the original arcade pixel art, chunky dark navy outlines, crisp cel-shading with hard pixel clusters, large head (~2.5 heads tall including hair), determined small mouth, blue iris, white maid headband, curved loop of hair at top, blue side bow, dark royal blue waist-length hair curled with cyan tips and ONE small whale tail fluke behind the hair, navy long sleeves, bare clenched hands with white ruffled cuffs, gold bow accents, bell skirt, white apron bearing a small blue whale, white knee socks with ribbons, dark Mary Jane shoes. No other changes to face, identity, camera, proportions, palette, costume. Transparent EMPTY background, NO GROUND OR SHADOW. No VFX, no lines, no motion streaks, no typography, guides, gridlines, numbers or labels. Draw each fully dressed athlete, wear matching dark opaque athletic shorts under skirt for martial arts; no visible underwear. Draw each entire figure down to shoes, top curl and flukes, leaving clear empty padding, at least 10% of each cell on all sides, no touching figures, one character per cell, no clipping. Same camera distance, level baseline in each row. Each pose must be DISTINCT and logically in between the previous and next. Orthographic 2D side-view at eye level, character facing and attacking a target OFF THE RIGHT edge of screen. Strongly dynamic poses, different shoulder and leg angles. At least one shoe PLANTED ON THE GROUND in every single pose. Velocities should be particularly clear from the weight shift of hips, shoulders, planted rear foot, follow-through of curls and skirt and tail. In all contact poses show the entire extended limb fully, attacking to the RIGHT, and draw the fist or shoe with a crisp silhouette as the furthest-right thing in that cell. Do not include target or opponent, only the single reference fighter once per cell. Portrait 3:4 SHEET OF EXACTLY 12 SPRITES in a regular grid with THREE COLUMNS by FOUR ROWS. Each row is 3 separate poses. Same horizontal spacing, consistent large gutter of clear alpha between sprites. The four rows animate two moves. FIRST pose in rows TWO and FOUR is the crucial extended ATTACK CONTACT FRAME with the attacker's weight shifted strongly forward. A martial artist performing controlled high kicks with closed fists raised as guard. Athletic movement, modest costume, opaque dark shorts, neutral level camera. ROW 1: light snap front kick prep. #1 reference ready stance, #2 shifts to support on back foot, #3 front knee rises high toward chest, front foot tucked.\nROW 2: #4 SNAP KICK CONTACT! Balances on one foot, lead leg stretched up diagonally long towards the RIGHT, raised front boot at face height, torso leans back. #5 quickly pulls foot back in under knee, #6 planted ready stance.\nROW 3: powerful REAR high roundhouse kick prep. #7 braces feet wide, #8 coils low with twisting shoulders, back arm out, #9 lifts bent rear leg high in a turning motion as foot pivots, fists tight.\nROW 4: #10 HEAVY HIGH ROUND KICK CONTACT! Hair swings violently left, torso tilts left, one foot stays planted, the other leg makes a huge sweep up to the RIGHT, fully extended straight with shoe at HEAD height hitting cheek of imaginary target. #11 rotates hip back and lowers knee, #12 both feet back on ground ready for next move."
+    },
+    "focus_sheet": {
+      "source": "res://source/motion_v2/strike_focus.png",
+      "prompt": "A single transparent pixel-art animation SPRITE SHEET for a 2D side-scrolling fighting game. Edit only poses of the supplied same character (two sizes of one model sheet). Preserve EXACTLY the original arcade pixel art, chunky dark navy outlines, crisp cel-shading with hard pixel clusters, large head (~2.5 heads tall including hair), determined small mouth, blue iris, white maid headband, curved loop of hair at top, blue side bow, dark royal blue waist-length hair curled with cyan tips and ONE small whale tail fluke behind the hair, navy long sleeves, bare clenched hands with white ruffled cuffs, gold bow accents, bell skirt, white apron bearing a small blue whale, white knee socks with ribbons, dark Mary Jane shoes. No other changes to face, identity, camera, proportions, palette, costume. Transparent EMPTY background, NO GROUND OR SHADOW. No VFX, no lines, no motion streaks, no typography, guides, gridlines, numbers or labels. Draw each fully dressed athlete, wear matching dark opaque athletic shorts under skirt for martial arts; no visible underwear. Draw each entire figure down to shoes, top curl and flukes, leaving clear empty padding, at least 10% of each cell on all sides, no touching figures, one character per cell, no clipping. Same camera distance, level baseline in each row. Each pose must be DISTINCT and logically in between the previous and next. Orthographic 2D side-view at eye level, character facing and attacking a target OFF THE RIGHT edge of screen. Strongly dynamic poses, different shoulder and leg angles. At least one shoe PLANTED ON THE GROUND in every single pose. Velocities should be particularly clear from the weight shift of hips, shoulders, planted rear foot, follow-through of curls and skirt and tail. In all contact poses show the entire extended limb fully, attacking to the RIGHT, and draw the fist or shoe with a crisp silhouette as the furthest-right thing in that cell. Do not include target or opponent, only the single reference fighter once per cell. Transparent 2-column by 2-row square of FOUR total action poses for a side-on martial arts game. Please make both TOP row cells stand on ONE planted foot with the other leg kicking diagonally to the right AT EYEBROW HEIGHT, heel must be at same height as the character's forehead and shoe must extend well to screen right. Top left light front snap kick with fists held high as guard and hair flowing to left, top right heavier roundhouse rear kick with extended leg and one arm balancing behind. BOTTOM ROW lower left and lower right poses are different KNEE STRIKES driving toward screen RIGHT. Hips pushed forward, knee raised VERY HIGH in front of her at the same level as her own CHEST, knee itself at far right ahead of both hands. Boot curled back underneath knee. No jump, one boot stays planted for every pose. Athletic full coverage dark navy shorts under the fully covering flowing ruffled bell skirt. Maintain the fixed size of the supplied large head and fierce expression in each of the four distinct full-body poses. Leave clear 10% transparent margins on all four sides of all 4 figures."
+    },
+    "strips": [
+      {
+        "impact": {
+          "frame": 3,
+          "x": 325,
+          "y": 101,
+          "shift": 0
+        },
+        "output": "res://art/motion_v2/light_kick.png",
+        "preview": "res://.local/motion/strike_light_kick_qa.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 224,
+            "anchor": 0.6116,
+            "dx": 0
+          },
+          {
+            "i": 1,
+            "height": 222,
+            "anchor": 0.6535,
+            "dx": -9
+          },
+          {
+            "i": 2,
+            "height": 227,
+            "anchor": 0.5541,
+            "dx": 9
+          },
+          {
+            "i": 3,
+            "contact": 10,
+            "height": 239,
+            "anchor": 0.41019,
+            "dx": 0
+          },
+          {
+            "i": 4,
+            "height": 228,
+            "anchor": 0.5607,
+            "dx": 15
+          },
+          {
+            "i": 5,
+            "height": 224,
+            "anchor": 0.635,
+            "dx": 0
+          }
+        ]
+      },
+      {
+        "impact": {
+          "frame": 3,
+          "x": 338,
+          "y": 92,
+          "shift": 0
+        },
+        "output": "res://art/motion_v2/heavy_kick.png",
+        "preview": "res://.local/motion/strike_heavy_kick_qa.png",
+        "frames": [
+          {
+            "i": 6,
+            "height": 219,
+            "anchor": 0.5627,
+            "dx": 0
+          },
+          {
+            "i": 7,
+            "height": 217,
+            "anchor": 0.5582,
+            "dx": -6
+          },
+          {
+            "i": 8,
+            "height": 224,
+            "anchor": 0.5037,
+            "dx": 9
+          },
+          {
+            "i": 9,
+            "height": 238,
+            "anchor": 0.3666,
+            "dx": 0
+          },
+          {
+            "i": 10,
+            "height": 225,
+            "anchor": 0.5293,
+            "dx": 14
+          },
+          {
+            "i": 11,
+            "height": 224,
+            "anchor": 0.6111,
+            "dx": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": "res://source/motion_v2/strike_low.png",
+    "cols": 3,
+    "rows": 4,
+    "threshold": 145,
+    "report": "res://.local/motion/strike_low.json",
+    "source": {
+      "kind": "Codex image_gen",
+      "references": [
+        "res://source/standing_reference.png",
+        "res://source/reference.png"
+      ],
+      "prompt": "A single transparent pixel-art animation SPRITE SHEET for a 2D side-scrolling fighting game. Edit only poses of the supplied same character (two sizes of one model sheet). Preserve EXACTLY the original arcade pixel art, chunky dark navy outlines, crisp cel-shading with hard pixel clusters, large head (~2.5 heads tall including hair), determined small mouth, blue iris, white maid headband, curved loop of hair at top, blue side bow, dark royal blue waist-length hair curled with cyan tips and ONE small whale tail fluke behind the hair, navy long sleeves, bare clenched hands with white ruffled cuffs, gold bow accents, bell skirt, white apron bearing a small blue whale, white knee socks with ribbons, dark Mary Jane shoes. No other changes to face, identity, camera, proportions, palette, costume. Transparent EMPTY background, NO GROUND OR SHADOW. No VFX, no lines, no motion streaks, no typography, guides, gridlines, numbers or labels. Draw each fully dressed athlete, wear matching dark opaque athletic shorts under skirt for martial arts; no visible underwear. Draw each entire figure down to shoes, top curl and flukes, leaving clear empty padding, at least 10% of each cell on all sides, no touching figures, one character per cell, no clipping. Same camera distance, level baseline in each row. Each pose must be DISTINCT and logically in between the previous and next. Orthographic 2D side-view at eye level, character facing and attacking a target OFF THE RIGHT edge of screen. Strongly dynamic poses, different shoulder and leg angles. At least one shoe PLANTED ON THE GROUND in every single pose. Velocities should be particularly clear from the weight shift of hips, shoulders, planted rear foot, follow-through of curls and skirt and tail. In all contact poses show the entire extended limb fully, attacking to the RIGHT, and draw the fist or shoe with a crisp silhouette as the furthest-right thing in that cell. Do not include target or opponent, only the single reference fighter once per cell. Portrait 3:4 SHEET OF EXACTLY 12 SPRITES in a regular grid with THREE COLUMNS by FOUR ROWS. Each row is 3 separate poses. Same horizontal spacing, consistent large gutter of clear alpha between sprites. The four rows animate two moves. FIRST pose in rows TWO and FOUR is the crucial extended ATTACK CONTACT FRAME with the attacker's weight shifted strongly forward. Two different martial arts kicks, modest costume. ROW 1: crouching low sweep setup. #1 stance, #2 knees bend deeply, #3 crouches very low with left hand bracing on the floor on the left, coiling under. ROW 2: #4 LOW KICK CONTACT. Kick at ANKLE height, in a long low sliding leg sweep posture. Crouched on the ground with one hand supporting on floor, rear knee folded, front leg fully straight stretched very far to the RIGHT almost parallel to floor. Toe of front kick is just off the ground. #5 draws extended foot back under her body in a crouch, #6 rises back to normal guard.\nROW 3: preparation for a mid-level side kick. #7 arm guard and ready feet, #8 twists sideways shifting weight to support foot, #9 draws knee high with shoe tucked under knee.\nROW 4: #10 SIDE KICK CONTACT! Side-on to camera, her support foot planted, body tilting left, other leg COMPLETELY straight extended far outward to the RIGHT at waist height, heel out, leg horizontal parallel to floor. #11 leg bends and retracts, torso rises, #12 returns to guard."
+    },
+    "strips": [
+      {
+        "impact": {
+          "frame": 3,
+          "x": 379,
+          "y": 238,
+          "shift": 0
+        },
+        "output": "res://art/motion_v2/sweep.png",
+        "preview": "res://.local/motion/strike_sweep_qa.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 224,
+            "anchor": 0.5733,
+            "dx": 0
+          },
+          {
+            "i": 1,
+            "height": 197,
+            "anchor": 0.5333,
+            "dx": 2
+          },
+          {
+            "i": 2,
+            "height": 170,
+            "anchor": 0.5097,
+            "dx": 13
+          },
+          {
+            "i": 3,
+            "height": 161,
+            "anchor": 0.17222,
+            "dx": 0
+          },
+          {
+            "i": 4,
+            "height": 180,
+            "anchor": 0.5269,
+            "dx": 14
+          },
+          {
+            "i": 5,
+            "height": 221,
+            "anchor": 0.5687,
+            "dx": 0
+          }
+        ]
+      },
+      {
+        "impact": {
+          "frame": 3,
+          "x": 388,
+          "y": 144,
+          "shift": 10
+        },
+        "output": "res://art/motion_v2/side_kick.png",
+        "preview": "res://.local/motion/strike_side_kick_qa.png",
+        "frames": [
+          {
+            "i": 6,
+            "height": 222,
+            "anchor": 0.583,
+            "dx": 0
+          },
+          {
+            "i": 7,
+            "height": 219,
+            "anchor": 0.5991,
+            "dx": 2
+          },
+          {
+            "i": 8,
+            "height": 228,
+            "anchor": 0.5852,
+            "dx": 24
+          },
+          {
+            "i": 9,
+            "height": 224,
+            "anchor": 0.16906,
+            "dx": 0
+          },
+          {
+            "i": 10,
+            "height": 225,
+            "anchor": 0.5062,
+            "dx": 25
+          },
+          {
+            "i": 11,
+            "height": 224,
+            "anchor": 0.5938,
+            "dx": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": "res://source/motion_v2/strike_spin.png",
+    "cols": 3,
+    "rows": 4,
+    "threshold": 145,
+    "report": "res://.local/motion/strike_spin.json",
+    "source": {
+      "kind": "Codex image_gen",
+      "references": [
+        "res://source/standing_reference.png",
+        "res://source/reference.png"
+      ],
+      "prompt": "A single transparent pixel-art animation SPRITE SHEET for a 2D side-scrolling fighting game. Edit only poses of the supplied same character (two sizes of one model sheet). Preserve EXACTLY the original arcade pixel art, chunky dark navy outlines, crisp cel-shading with hard pixel clusters, large head (~2.5 heads tall including hair), determined small mouth, blue iris, white maid headband, curved loop of hair at top, blue side bow, dark royal blue waist-length hair curled with cyan tips and ONE small whale tail fluke behind the hair, navy long sleeves, bare clenched hands with white ruffled cuffs, gold bow accents, bell skirt, white apron bearing a small blue whale, white knee socks with ribbons, dark Mary Jane shoes. No other changes to face, identity, camera, proportions, palette, costume. Transparent EMPTY background, NO GROUND OR SHADOW. No VFX, no lines, no motion streaks, no typography, guides, gridlines, numbers or labels. Draw each fully dressed athlete, wear matching dark opaque athletic shorts under skirt for martial arts; no visible underwear. Draw each entire figure down to shoes, top curl and flukes, leaving clear empty padding, at least 10% of each cell on all sides, no touching figures, one character per cell, no clipping. Same camera distance, level baseline in each row. Each pose must be DISTINCT and logically in between the previous and next. Orthographic 2D side-view at eye level, character facing and attacking a target OFF THE RIGHT edge of screen. Strongly dynamic poses, different shoulder and leg angles. At least one shoe PLANTED ON THE GROUND in every single pose. Velocities should be particularly clear from the weight shift of hips, shoulders, planted rear foot, follow-through of curls and skirt and tail. In all contact poses show the entire extended limb fully, attacking to the RIGHT, and draw the fist or shoe with a crisp silhouette as the furthest-right thing in that cell. Do not include target or opponent, only the single reference fighter once per cell. Portrait 3:4 SHEET OF EXACTLY 12 SPRITES in a regular grid with THREE COLUMNS by FOUR ROWS. Each row is 3 separate poses. Same horizontal spacing, consistent large gutter of clear alpha between sprites. The four rows animate two moves. FIRST pose in rows TWO and FOUR is the crucial extended ATTACK CONTACT FRAME with the attacker's weight shifted strongly forward. Controlled martial arts moves, modest dark athletic shorts. ROW 1: rear spinning high kick preparation. #1 alert guard, #2 rotates away to left, head turns with hair whipping behind, #3 back to camera in full pivot, lifts bent rear knee and looks right over shoulder.\nROW 2: #4 SPINNING KICK CONTACT! Presented diagonally from the back, eyes looking over shoulder toward RIGHT. One foot stays grounded, the other leg stretches out long to RIGHT striking at eye level with heel, body leans far to left for balance, both arms out, bright hair whirls to left. #5 continues rotation with foot coming down, #6 returns to right facing guard.\nROW 3: preparing a standing knee strike. #7 guard, #8 bends slightly, rear foot pushes, arms raise, #9 arms thrust forward for grapple while rear knee begins to rise.\nROW 4: #10 KNEE STRIKE CONTACT! One leg planted on ground angled toward right, knee of the other leg THRUST far to the right at rib height with powerful forward hip motion, hips and foot point right, toe folded tightly under skirt. Fists pulled back by her face, knee clearly furthest to right. #11 pulls knee back and lowers it, #12 both feet planted in fighting guard."
+    },
+    "strips": [
+      {
+        "impact": {
+          "frame": 3,
+          "x": 375,
+          "y": 99,
+          "shift": 0
+        },
+        "output": "res://art/motion_v2/spin.png",
+        "preview": "res://.local/motion/strike_spin_qa.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 224,
+            "anchor": 0.5724,
+            "dx": 0
+          },
+          {
+            "i": 1,
+            "height": 220,
+            "anchor": 0.6262,
+            "dx": -8
+          },
+          {
+            "i": 2,
+            "height": 222,
+            "anchor": 0.5515,
+            "dx": 18
+          },
+          {
+            "i": 3,
+            "contact": 5,
+            "height": 242,
+            "anchor": 0.18869,
+            "dx": 0
+          },
+          {
+            "i": 4,
+            "height": 222,
+            "anchor": 0.4375,
+            "dx": 26
+          },
+          {
+            "i": 5,
+            "height": 223,
+            "anchor": 0.5804,
+            "dx": 0
+          }
+        ]
+      },
+      {
+        "impact": {
+          "frame": 3,
+          "x": 322,
+          "y": 138,
+          "shift": 0
+        },
+        "output": "res://art/motion_v2/knee.png",
+        "preview": "res://.local/motion/strike_knee_qa.png",
+        "frames": [
+          {
+            "i": 6,
+            "height": 224,
+            "anchor": 0.5845,
+            "dx": 0
+          },
+          {
+            "i": 7,
+            "height": 207,
+            "anchor": 0.4317,
+            "dx": 3
+          },
+          {
+            "i": 8,
+            "height": 220,
+            "anchor": 0.2406,
+            "dx": 12
+          },
+          {
+            "i": 9,
+            "contact": 12,
+            "height": 230,
+            "anchor": 0.27433,
+            "dx": 0
+          },
+          {
+            "i": 10,
+            "height": 222,
+            "anchor": 0.3626,
+            "dx": 14
+          },
+          {
+            "i": 11,
+            "height": 224,
+            "anchor": 0.567,
+            "dx": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": "res://source/motion_v2/strike_upper.png",
+    "cols": 4,
+    "rows": 2,
+    "threshold": 145,
+    "report": "res://.local/motion/strike_upper.json",
+    "source": {
+      "kind": "Codex image_gen",
+      "references": [
+        "res://source/standing_reference.png",
+        "res://source/reference.png"
+      ],
+      "prompt": "A single transparent pixel-art animation SPRITE SHEET for a 2D side-scrolling fighting game. Edit only poses of the supplied same character (two sizes of one model sheet). Preserve EXACTLY the original arcade pixel art, chunky dark navy outlines, crisp cel-shading with hard pixel clusters, large head (~2.5 heads tall including hair), determined small mouth, blue iris, white maid headband, curved loop of hair at top, blue side bow, dark royal blue waist-length hair curled with cyan tips and ONE small whale tail fluke behind the hair, navy long sleeves, bare clenched hands with white ruffled cuffs, gold bow accents, bell skirt, white apron bearing a small blue whale, white knee socks with ribbons, dark Mary Jane shoes. No other changes to face, identity, camera, proportions, palette, costume. Transparent EMPTY background, NO GROUND OR SHADOW. No VFX, no lines, no motion streaks, no typography, guides, gridlines, numbers or labels. Draw each fully dressed athlete, wear matching dark opaque athletic shorts under skirt for martial arts; no visible underwear. Draw each entire figure down to shoes, top curl and flukes, leaving clear empty padding, at least 10% of each cell on all sides, no touching figures, one character per cell, no clipping. Same camera distance, level baseline in each row. Each pose must be DISTINCT and logically in between the previous and next. Orthographic 2D side-view at eye level, character facing and attacking a target OFF THE RIGHT edge of screen. Strongly dynamic poses, different shoulder and leg angles. At least one shoe PLANTED ON THE GROUND in every single pose. Velocities should be particularly clear from the weight shift of hips, shoulders, planted rear foot, follow-through of curls and skirt and tail. In all contact poses show the entire extended limb fully, attacking to the RIGHT, and draw the fist or shoe with a crisp silhouette as the furthest-right thing in that cell. Do not include target or opponent, only the single reference fighter once per cell. Wide landscape 2:1 canvas EXACTLY 8 full-body figures arranged in TWO perfectly aligned ROWS of FOUR COLUMNS with generous transparent space between characters. Eight distinct sequential poses of ONE strong punch, shift weight, keep same character size and head size. The first pose of the SECOND row is the full-contact punch pose. Powerful rising uppercut punch, no jumping, both feet on floor throughout. TOP row 1 alert guard like reference, 2 sinks by flexing both knees, 3 low coil with rear fist lowered beside hip, 4 shoulders turn, legs begin to straighten and fist starts travelling upwards in front. BOTTOM row 5 IMPACT! Explosive rising uppercut. Reach as far as possible strong diagonal up and out to screen RIGHT, fist extended at level of FOREHEAD, forearm raised diagonally. Both heels down or rear heel lifting slightly, hips forward, front knee bent. Fist highest and furthest right extension, clear space between head and fist. 6 follow through and fist raises above her forehead, 7 elbow folds in, weight returns to heels, 8 original guard."
+    },
+    "strips": [
+      {
+        "impact": {
+          "frame": 3,
+          "x": 327,
+          "y": 81,
+          "shift": 0
+        },
+        "output": "res://art/motion_v2/upper.png",
+        "preview": "res://.local/motion/strike_upper_qa.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 224,
+            "anchor": 0.6,
+            "dx": 0
+          },
+          {
+            "i": 2,
+            "height": 187,
+            "anchor": 0.5565,
+            "dx": -6
+          },
+          {
+            "i": 3,
+            "height": 211,
+            "anchor": 0.5735,
+            "dx": 8
+          },
+          {
+            "i": 5,
+            "height": 235,
+            "anchor": 0.19608,
+            "dx": 0
+          },
+          {
+            "i": 6,
+            "height": 225,
+            "anchor": 0.5989,
+            "dx": 14
+          },
+          {
+            "i": 7,
+            "height": 224,
+            "anchor": 0.5934,
+            "dx": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": "res://source/motion_v2/strike_heavy.png",
+    "cols": 4,
+    "rows": 2,
+    "threshold": 145,
+    "report": "res://.local/motion/strike_heavy.json",
+    "source": {
+      "kind": "Codex image_gen",
+      "references": [
+        "res://source/standing_reference.png",
+        "res://source/reference.png"
+      ],
+      "prompt": "A single transparent pixel-art animation SPRITE SHEET for a 2D side-scrolling fighting game. Edit only poses of the supplied same character (two sizes of one model sheet). Preserve EXACTLY the original arcade pixel art, chunky dark navy outlines, crisp cel-shading with hard pixel clusters, large head (~2.5 heads tall including hair), determined small mouth, blue iris, white maid headband, curved loop of hair at top, blue side bow, dark royal blue waist-length hair curled with cyan tips and ONE small whale tail fluke behind the hair, navy long sleeves, bare clenched hands with white ruffled cuffs, gold bow accents, bell skirt, white apron bearing a small blue whale, white knee socks with ribbons, dark Mary Jane shoes. No other changes to face, identity, camera, proportions, palette, costume. Transparent EMPTY background, NO GROUND OR SHADOW. No VFX, no lines, no motion streaks, no typography, guides, gridlines, numbers or labels. Draw each fully dressed athlete, wear matching dark opaque athletic shorts under skirt for martial arts; no visible underwear. Draw each entire figure down to shoes, top curl and flukes, leaving clear empty padding, at least 10% of each cell on all sides, no touching figures, one character per cell, no clipping. Same camera distance, level baseline in each row. Each pose must be DISTINCT and logically in between the previous and next. Orthographic 2D side-view at eye level, character facing and attacking a target OFF THE RIGHT edge of screen. Strongly dynamic poses, different shoulder and leg angles. At least one shoe PLANTED ON THE GROUND in every single pose. Velocities should be particularly clear from the weight shift of hips, shoulders, planted rear foot, follow-through of curls and skirt and tail. In all contact poses show the entire extended limb fully, attacking to the RIGHT, and draw the fist or shoe with a crisp silhouette as the furthest-right thing in that cell. Do not include target or opponent, only the single reference fighter once per cell. Wide landscape 2:1 canvas EXACTLY 8 full-body figures arranged in TWO perfectly aligned ROWS of FOUR COLUMNS with generous transparent space between characters. Eight distinct sequential poses of ONE strong punch, shift weight, keep same character size and head size. The first pose of the SECOND row is the full-contact punch pose. Explosive low driving heavy punch. TOP row 1 guard stance same as reference, 2 weight sinks with wide legs bent, 3 extreme windup coiling shoulders back, gloved-looking but bare fist cocked behind waist, other hand protecting face, 4 propels forward, hips turn, rear heel lifting, back hand begins to shoot forward. BOTTOM row 5 MASSIVE IMPACT! Torso leaning very far forward at a 45-degree angle, knee deeply bent in a long low lunge, stretches near arm DEAD STRAIGHT to far screen RIGHT, fist at level of chest half the standing height above ground. Fully stretched right arm, fist facing down, head over shoulder, hair flying back nearly horizontal. 6 torso still low, follow through, arm begins bending. 7 arm recoils into raised fists, weight returns to center, 8 identical guard as reference."
+    },
+    "strips": [
+      {
+        "impact": {
+          "frame": 4,
+          "x": 317,
+          "y": 152,
+          "shift": 0
+        },
+        "output": "res://art/motion_v2/heavy.png",
+        "preview": "res://.local/motion/strike_heavy_qa.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 224,
+            "anchor": 0.5968,
+            "dx": 0
+          },
+          {
+            "i": 1,
+            "height": 214,
+            "anchor": 0.5,
+            "dx": -4
+          },
+          {
+            "i": 2,
+            "height": 206,
+            "anchor": 0.5387,
+            "dx": -8
+          },
+          {
+            "i": 3,
+            "height": 207,
+            "anchor": 0.506,
+            "dx": 7
+          },
+          {
+            "i": 4,
+            "contact": 0,
+            "height": 215,
+            "anchor": 0.37989,
+            "dx": 0
+          },
+          {
+            "i": 5,
+            "height": 203,
+            "anchor": 0.4631,
+            "dx": 10
+          },
+          {
+            "i": 6,
+            "height": 219,
+            "anchor": 0.5359,
+            "dx": 4
+          },
+          {
+            "i": 7,
+            "height": 224,
+            "anchor": 0.6043,
+            "dx": 0
+          }
+        ]
+      }
+    ]
+  }
+]

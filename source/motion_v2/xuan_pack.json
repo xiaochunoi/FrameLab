@@ -1,0 +1,9 @@
+{
+  "source": "Codex image generation, referenced to FrameLab's xuanjiao, xuan_attacks and xuanjiao_heated PNGs. Twelve isolated drawings in each sheet. Repack with res://tools/xuan_pack.gd.",
+  "format": "One row per sprite in reading order. [display height, optional horizontal anchor fraction, optional shoe offset]. Phase 2 uses the same contact timing and silhouette with a baked heat palette. Awaken has original painted gold armor.",
+  "footwork": [[250],[247],[239],[209],[247,0.55],[240,0.52],[236,0.54],[248,0.56],[224,0.52,-5],[233,0.54],[241],[205]],
+  "punch": [[248],[229],[238,0.48],[231,0.445],[238,0.48],[246],[223],[240],[233,0.45],[224,0.43],[233],[247]],
+  "kick": [[235],[247,0.51],[246,0.45],[249,0.34],[245,0.53],[238],[243],[197],[219,0.48],[227,0.34],[213],[251]],
+  "hurt": [[249],[236,0.61],[211],[180],[208,0.54,-13],[164,0.52,-24],[164,0.50],[110,0.50],[183,0.53],[196,0.53],[214],[216]],
+  "awaken": [[247],[246],[233],[227],[247],[241],[248],[238],[247],[247],[247],[261]]
+}

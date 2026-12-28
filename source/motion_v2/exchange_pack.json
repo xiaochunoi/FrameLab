@@ -1,0 +1,501 @@
+[
+  {
+    "input": "res://source/motion_v2/exchange_guard.png",
+    "cols": 4,
+    "rows": 4,
+    "threshold": 211,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/guard.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 224,
+            "anchor": 0.624,
+            "dy": 0
+          },
+          {
+            "i": 1,
+            "height": 223,
+            "anchor": 0.616,
+            "dy": 0
+          },
+          {
+            "i": 2,
+            "height": 221,
+            "anchor": 0.621,
+            "dy": 0
+          },
+          {
+            "i": 3,
+            "height": 210,
+            "anchor": 0.637,
+            "dy": 0
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/low_guard.png",
+        "frames": [
+          {
+            "i": 4,
+            "height": 206,
+            "anchor": 0.614,
+            "dy": 0
+          },
+          {
+            "i": 5,
+            "height": 190,
+            "anchor": 0.594,
+            "dy": 0
+          },
+          {
+            "i": 6,
+            "height": 154,
+            "anchor": 0.598,
+            "dy": 0
+          },
+          {
+            "i": 7,
+            "height": 181,
+            "anchor": 0.66,
+            "dy": 0
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/block.png",
+        "frames": [
+          {
+            "i": 8,
+            "height": 209,
+            "anchor": 0.664,
+            "dy": 0
+          },
+          {
+            "i": 9,
+            "height": 202,
+            "anchor": 0.676,
+            "dy": 0
+          },
+          {
+            "i": 10,
+            "height": 211,
+            "anchor": 0.564,
+            "dy": 0
+          },
+          {
+            "i": 11,
+            "height": 220,
+            "anchor": 0.613,
+            "dy": 0
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/parry.png",
+        "frames": [
+          {
+            "i": 12,
+            "height": 222,
+            "anchor": 0.625,
+            "dy": 0
+          },
+          {
+            "i": 13,
+            "height": 221,
+            "anchor": 0.601,
+            "dy": 0
+          },
+          {
+            "i": 14,
+            "height": 214,
+            "anchor": 0.447,
+            "dy": 0
+          },
+          {
+            "i": 15,
+            "height": 223,
+            "anchor": 0.596,
+            "dy": 0
+          }
+        ]
+      }
+    ],
+    "source": "Codex image_gen (transparent), aligned in tools/pack_motion_v2.gd. References: source/standing_reference.png, source/reference.png."
+  },
+  {
+    "input": "res://source/motion_v2/exchange_evade.png",
+    "cols": 4,
+    "rows": 4,
+    "threshold": 129,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/dodge_in.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 193,
+            "anchor": 0.548,
+            "dy": 0
+          },
+          {
+            "i": 1,
+            "height": 181,
+            "anchor": 0.454,
+            "dy": 0
+          },
+          {
+            "i": 2,
+            "height": 158,
+            "anchor": 0.463,
+            "dy": 0
+          },
+          {
+            "i": 3,
+            "height": 208,
+            "anchor": 0.571,
+            "dy": 0
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/dodge_out.png",
+        "frames": [
+          {
+            "i": 4,
+            "height": 222,
+            "anchor": 0.648,
+            "dy": 0
+          },
+          {
+            "i": 5,
+            "height": 214,
+            "anchor": 0.675,
+            "dy": 0
+          },
+          {
+            "i": 6,
+            "height": 207,
+            "anchor": 0.653,
+            "dy": 0
+          },
+          {
+            "i": 7,
+            "height": 189,
+            "anchor": 0.581,
+            "dy": 0
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/roll.png",
+        "frames": [
+          {
+            "i": 8,
+            "height": 167,
+            "anchor": 0.51,
+            "dy": 0
+          },
+          {
+            "i": 9,
+            "height": 168,
+            "anchor": 0.498,
+            "dy": 0
+          },
+          {
+            "i": 10,
+            "height": 164,
+            "anchor": 0.487,
+            "dy": 0
+          },
+          {
+            "i": 11,
+            "height": 160,
+            "anchor": 0.494,
+            "dy": 0
+          },
+          {
+            "i": 12,
+            "height": 153,
+            "anchor": 0.477,
+            "dy": 0
+          },
+          {
+            "i": 13,
+            "height": 184,
+            "anchor": 0.548,
+            "dy": 0
+          },
+          {
+            "i": 14,
+            "height": 183,
+            "anchor": 0.508,
+            "dy": 0
+          },
+          {
+            "i": 15,
+            "height": 216,
+            "anchor": 0.611,
+            "dy": 0
+          }
+        ]
+      }
+    ],
+    "source": "Codex image_gen (transparent), aligned in tools/pack_motion_v2.gd. References: source/standing_reference.png, source/reference.png."
+  },
+  {
+    "input": "res://source/motion_v2/exchange_hurt.png",
+    "cols": 4,
+    "rows": 4,
+    "threshold": 129,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/hurt.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 217,
+            "anchor": 0.674,
+            "dy": 0
+          },
+          {
+            "i": 1,
+            "height": 218,
+            "anchor": 0.661,
+            "dy": 0
+          },
+          {
+            "i": 2,
+            "height": 192,
+            "anchor": 0.575,
+            "dy": 0
+          },
+          {
+            "i": 3,
+            "height": 210,
+            "anchor": 0.59,
+            "dy": 0
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/broken.png",
+        "frames": [
+          {
+            "i": 4,
+            "height": 217,
+            "anchor": 0.666,
+            "dy": 0
+          },
+          {
+            "i": 5,
+            "height": 222,
+            "anchor": 0.663,
+            "dy": 0
+          },
+          {
+            "i": 6,
+            "height": 215,
+            "anchor": 0.681,
+            "dy": 0
+          },
+          {
+            "i": 7,
+            "height": 193,
+            "anchor": 0.59,
+            "dy": 0
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/down.png",
+        "frames": [
+          {
+            "i": 8,
+            "height": 212,
+            "anchor": 0.618,
+            "dy": 0
+          },
+          {
+            "i": 9,
+            "height": 169,
+            "anchor": 0.535,
+            "dy": -9
+          },
+          {
+            "i": 10,
+            "height": 141,
+            "anchor": 0.51,
+            "dy": -4
+          },
+          {
+            "i": 11,
+            "height": 112,
+            "anchor": 0.496,
+            "dy": 0
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/get_up.png",
+        "frames": [
+          {
+            "i": 12,
+            "height": 153,
+            "anchor": 0.503,
+            "dy": 0
+          },
+          {
+            "i": 13,
+            "height": 174,
+            "anchor": 0.541,
+            "dy": 0
+          },
+          {
+            "i": 14,
+            "height": 171,
+            "anchor": 0.537,
+            "dy": 0
+          },
+          {
+            "i": 15,
+            "height": 203,
+            "anchor": 0.607,
+            "dy": 0
+          }
+        ]
+      }
+    ],
+    "source": "Codex image_gen (transparent), aligned in tools/pack_motion_v2.gd. References: source/standing_reference.png, source/reference.png."
+  },
+  {
+    "input": "res://source/motion_v2/exchange_throw.png",
+    "cols": 4,
+    "rows": 2,
+    "threshold": 129,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/throw.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 222,
+            "anchor": 0.58,
+            "dy": 0
+          },
+          {
+            "i": 1,
+            "height": 220,
+            "anchor": 0.478,
+            "dy": 0
+          },
+          {
+            "i": 2,
+            "height": 216,
+            "anchor": 0.398,
+            "dy": 0
+          },
+          {
+            "i": 3,
+            "height": 214,
+            "anchor": 0.606,
+            "dy": 0
+          },
+          {
+            "i": 4,
+            "height": 220,
+            "anchor": 0.615,
+            "dy": 0
+          },
+          {
+            "i": 5,
+            "height": 227,
+            "anchor": 0.581,
+            "dy": 0
+          },
+          {
+            "i": 6,
+            "height": 209,
+            "anchor": 0.395,
+            "dy": 0
+          },
+          {
+            "i": 7,
+            "height": 182,
+            "anchor": 0.545,
+            "dy": 0
+          }
+        ]
+      }
+    ],
+    "source": "Codex image_gen (transparent), aligned in tools/pack_motion_v2.gd. References: source/standing_reference.png, source/reference.png."
+  },
+  {
+    "input": "res://source/motion_v2/exchange_toss.png",
+    "cols": 4,
+    "rows": 2,
+    "threshold": 129,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/toss.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 184,
+            "anchor": 0.435,
+            "dy": 0
+          },
+          {
+            "i": 1,
+            "height": 185,
+            "anchor": 0.506,
+            "dy": -18
+          },
+          {
+            "i": 2,
+            "height": 232,
+            "anchor": 0.514,
+            "dy": -7
+          },
+          {
+            "i": 3,
+            "height": 94,
+            "anchor": 0.505,
+            "dy": 0
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/toss_heated.png",
+        "frames": [
+          {
+            "i": 4,
+            "height": 184,
+            "anchor": 0.435,
+            "dy": 0
+          },
+          {
+            "i": 5,
+            "height": 185,
+            "anchor": 0.506,
+            "dy": -18
+          },
+          {
+            "i": 6,
+            "height": 232,
+            "anchor": 0.514,
+            "dy": -7
+          },
+          {
+            "i": 7,
+            "height": 94,
+            "anchor": 0.505,
+            "dy": 0
+          }
+        ]
+      }
+    ],
+    "source": "Codex image_gen (transparent), aligned in tools/pack_motion_v2.gd. References: art/xuanjiao.png, art/xuanjiao_heated.png."
+  }
+]

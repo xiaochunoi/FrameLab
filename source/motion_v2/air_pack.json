@@ -1,0 +1,262 @@
+[
+  {
+    "input": "res://source/motion_v2/air_jump.png",
+    "cols": 4,
+    "rows": 4,
+    "threshold": 120,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/jump_up.png",
+        "frames": [
+          {
+            "i": 15,
+            "height": 207,
+            "anchor": 0.6123,
+            "dy": 0
+          },
+          {
+            "i": 0,
+            "height": 224,
+            "anchor": 0.57,
+            "dy": -3
+          },
+          {
+            "i": 1,
+            "height": 224,
+            "anchor": 0.59,
+            "dy": -5
+          },
+          {
+            "i": 2,
+            "height": 197,
+            "anchor": 0.605,
+            "dy": -23
+          },
+          {
+            "i": 3,
+            "height": 180,
+            "anchor": 0.62,
+            "dy": -31
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/jump_fwd.png",
+        "frames": [
+          {
+            "i": 15,
+            "height": 207,
+            "anchor": 0.6123,
+            "dy": 0
+          },
+          {
+            "i": 4,
+            "height": 224,
+            "anchor": 0.568,
+            "dy": -1
+          },
+          {
+            "i": 5,
+            "height": 209,
+            "anchor": 0.615,
+            "dy": -8
+          },
+          {
+            "i": 6,
+            "height": 183,
+            "anchor": 0.626,
+            "dy": -26
+          },
+          {
+            "i": 7,
+            "height": 170,
+            "anchor": 0.639,
+            "dy": -40
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/jump_back.png",
+        "frames": [
+          {
+            "i": 15,
+            "height": 207,
+            "anchor": 0.6123,
+            "dy": 0
+          },
+          {
+            "i": 8,
+            "height": 216,
+            "anchor": 0.57,
+            "dy": -4
+          },
+          {
+            "i": 9,
+            "height": 208,
+            "anchor": 0.553,
+            "dy": -10
+          },
+          {
+            "i": 10,
+            "height": 180,
+            "anchor": 0.56,
+            "dy": -30
+          },
+          {
+            "i": 11,
+            "height": 174,
+            "anchor": 0.58,
+            "dy": -39
+          }
+        ]
+      }
+    ],
+    "source": "Codex image_gen (transparent). Character references: source/standing_reference.png and source/reference.png. Packed with Godot 4.8 tools/pack_motion_v2.gd."
+  },
+  {
+    "input": "res://source/motion_v2/air_attacks.png",
+    "cols": 5,
+    "rows": 2,
+    "threshold": 120,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/air_punch.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 221,
+            "anchor": 0.589,
+            "dy": -4
+          },
+          {
+            "i": 1,
+            "height": 211,
+            "anchor": 0.618,
+            "dy": -7
+          },
+          {
+            "i": 2,
+            "height": 205,
+            "anchor": 0.37,
+            "dy": -4
+          },
+          {
+            "i": 3,
+            "height": 201,
+            "anchor": 0.336,
+            "dy": -1
+          },
+          {
+            "i": 4,
+            "height": 211,
+            "anchor": 0.62,
+            "dy": -8
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/fly.png",
+        "frames": [
+          {
+            "i": 5,
+            "height": 220,
+            "anchor": 0.589,
+            "dy": -5
+          },
+          {
+            "i": 6,
+            "height": 208,
+            "anchor": 0.576,
+            "dy": -10
+          },
+          {
+            "i": 7,
+            "height": 209,
+            "anchor": 0.368,
+            "dy": -4
+          },
+          {
+            "i": 8,
+            "height": 205,
+            "anchor": 0.349,
+            "dy": -5
+          },
+          {
+            "i": 9,
+            "height": 206,
+            "anchor": 0.601,
+            "dy": -10
+          }
+        ]
+      }
+    ],
+    "source": "Codex image_gen (transparent). Character references: source/standing_reference.png and source/reference.png. Packed with Godot 4.8 tools/pack_motion_v2.gd."
+  },
+  {
+    "input": "res://source/motion_v2/air_landing.png",
+    "cols": 4,
+    "rows": 2,
+    "threshold": 120,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/fall.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 182,
+            "anchor": 0.634,
+            "dy": -31
+          },
+          {
+            "i": 1,
+            "height": 207,
+            "anchor": 0.635,
+            "dy": -11
+          },
+          {
+            "i": 2,
+            "height": 211,
+            "anchor": 0.636,
+            "dy": -5
+          },
+          {
+            "i": 3,
+            "height": 214,
+            "anchor": 0.638,
+            "dy": 0
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/land.png",
+        "frames": [
+          {
+            "i": 4,
+            "height": 185,
+            "anchor": 0.568,
+            "dy": 0
+          },
+          {
+            "i": 5,
+            "height": 187,
+            "anchor": 0.577,
+            "dy": 0
+          },
+          {
+            "i": 6,
+            "height": 206,
+            "anchor": 0.593,
+            "dy": 0
+          },
+          {
+            "i": 7,
+            "height": 220,
+            "anchor": 0.594,
+            "dy": 0
+          }
+        ]
+      }
+    ],
+    "source": "Codex image_gen (transparent). Character references: source/standing_reference.png and source/reference.png. Packed with Godot 4.8 tools/pack_motion_v2.gd."
+  }
+]

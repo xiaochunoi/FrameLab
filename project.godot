@@ -1,0 +1,40 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Godot/app_userdata/FrameLab · 序列帧研究室"
+config/name="潮汐对决"
+config/version="1.0.0"
+config/icon="res://icon.png"
+boot_splash/show_image=false
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.8", "GL Compatibility")
+
+[debug]
+
+file_logging/enable_file_logging.pc=true
+file_logging/max_log_files=5
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=960
+window/size/window_width_override=1440
+window/size/window_height_override=864
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+shader_compiler/shader_cache/enabled=false
+environment/defaults/default_clear_color=Color(0.047, 0.059, 0.086, 1)

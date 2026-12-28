@@ -1,0 +1,114 @@
+[
+  {
+    "input": "res://source/motion_v2/rival_vow.png",
+    "cols": 4,
+    "rows": 2,
+    "threshold": 176,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/rival_greet.png",
+        "preview": "res://.local/motion/rival_greet.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 252
+          },
+          {
+            "i": 1,
+            "height": 250
+          },
+          {
+            "i": 2,
+            "height": 215
+          },
+          {
+            "i": 3,
+            "height": 249
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/rival_win.png",
+        "preview": "res://.local/motion/rival_win.png",
+        "frames": [
+          {
+            "i": 4,
+            "height": 246
+          },
+          {
+            "i": 5,
+            "height": 248
+          },
+          {
+            "i": 6,
+            "height": 248
+          },
+          {
+            "i": 7,
+            "height": 254
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": "res://source/motion_v2/rival_rush.png",
+    "cols": 4,
+    "rows": 2,
+    "threshold": 176,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/rival_rush.png",
+        "preview": "res://.local/motion/rival_rush.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 250,
+            "anchor": 0.59
+          },
+          {
+            "i": 1,
+            "height": 193,
+            "anchor": 0.46
+          },
+          {
+            "i": 2,
+            "height": 232,
+            "anchor": 0.49
+          },
+          {
+            "i": 3,
+            "height": 211,
+            "anchor": 0.38
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/rival_air.png",
+        "preview": "res://.local/motion/rival_air.png",
+        "frames": [
+          {
+            "i": 4,
+            "height": 250,
+            "anchor": 0.48
+          },
+          {
+            "i": 5,
+            "height": 224,
+            "anchor": 0.46
+          },
+          {
+            "i": 6,
+            "height": 207,
+            "anchor": 0.3
+          },
+          {
+            "i": 7,
+            "height": 222,
+            "anchor": 0.6
+          }
+        ]
+      }
+    ]
+  }
+]

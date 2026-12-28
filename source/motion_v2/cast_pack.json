@@ -1,0 +1,274 @@
+[
+  {
+    "input": "res://source/motion_v2/cast_strike.png",
+    "cols": 4,
+    "rows": 2,
+    "threshold": 140,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/tail.png",
+        "preview": "res://.local/motion/tail.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 222,
+            "anchor": 0.54,
+            "dy": 0
+          },
+          {
+            "i": 1,
+            "height": 208,
+            "anchor": 0.5,
+            "dy": 0
+          },
+          {
+            "i": 2,
+            "height": 206,
+            "anchor": 0.33,
+            "dy": 0
+          },
+          {
+            "i": 3,
+            "height": 220,
+            "anchor": 0.51,
+            "dy": 0
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/tide.png",
+        "preview": "res://.local/motion/tide.png",
+        "frames": [
+          {
+            "i": 4,
+            "height": 222,
+            "anchor": 0.54,
+            "dy": 0
+          },
+          {
+            "i": 5,
+            "height": 212,
+            "anchor": 0.5,
+            "dy": 0
+          },
+          {
+            "i": 6,
+            "height": 205,
+            "anchor": 0.36,
+            "dy": 0
+          },
+          {
+            "i": 7,
+            "height": 218,
+            "anchor": 0.52,
+            "dy": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": "res://source/motion_v2/cast_charge.png",
+    "cols": 4,
+    "rows": 2,
+    "threshold": 140,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/geyser.png",
+        "preview": "res://.local/motion/geyser.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 180,
+            "anchor": 0.62,
+            "dy": 0
+          },
+          {
+            "i": 1,
+            "height": 210,
+            "anchor": 0.46,
+            "dy": 0
+          },
+          {
+            "i": 2,
+            "height": 230,
+            "anchor": 0.37,
+            "dy": -18
+          },
+          {
+            "i": 3,
+            "height": 229,
+            "anchor": 0.42,
+            "dy": -8
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/charge.png",
+        "preview": "res://.local/motion/charge.png",
+        "frames": [
+          {
+            "i": 4,
+            "height": 217,
+            "anchor": 0.61,
+            "dy": 0
+          },
+          {
+            "i": 5,
+            "height": 205,
+            "anchor": 0.61,
+            "dy": 0
+          },
+          {
+            "i": 6,
+            "height": 211,
+            "anchor": 0.46,
+            "dy": 0
+          },
+          {
+            "i": 7,
+            "height": 219,
+            "anchor": 0.6,
+            "dy": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": "res://source/motion_v2/cast_ritual.png",
+    "cols": 4,
+    "rows": 2,
+    "threshold": 140,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/finisher.png",
+        "preview": "res://.local/motion/finisher.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 219,
+            "anchor": 0.62,
+            "dy": 0
+          },
+          {
+            "i": 1,
+            "height": 215,
+            "anchor": 0.48,
+            "dy": 0
+          },
+          {
+            "i": 2,
+            "height": 227,
+            "anchor": 0.5,
+            "dy": 0
+          },
+          {
+            "i": 3,
+            "height": 218,
+            "anchor": 0.51,
+            "dy": 0
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/super_wave.png",
+        "preview": "res://.local/motion/super_wave.png",
+        "frames": [
+          {
+            "i": 4,
+            "height": 216,
+            "anchor": 0.6,
+            "dy": 0
+          },
+          {
+            "i": 5,
+            "height": 232,
+            "anchor": 0.63,
+            "dy": 0
+          },
+          {
+            "i": 6,
+            "height": 207,
+            "anchor": 0.49,
+            "dy": 0
+          },
+          {
+            "i": 7,
+            "height": 168,
+            "anchor": 0.57,
+            "dy": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": "res://source/motion_v2/ritual_intro.png",
+    "cols": 4,
+    "rows": 2,
+    "threshold": 140,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/enter.png",
+        "preview": "res://.local/motion/enter.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 229,
+            "anchor": 0.66,
+            "dy": 0
+          },
+          {
+            "i": 1,
+            "height": 210,
+            "anchor": 0.52,
+            "dy": 0
+          },
+          {
+            "i": 2,
+            "height": 222,
+            "anchor": 0.55,
+            "dy": 0
+          },
+          {
+            "i": 3,
+            "height": 223,
+            "anchor": 0.61,
+            "dy": 0
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/celebrate.png",
+        "preview": "res://.local/motion/celebrate.png",
+        "frames": [
+          {
+            "i": 4,
+            "height": 229,
+            "anchor": 0.63,
+            "dy": 0
+          },
+          {
+            "i": 5,
+            "height": 215,
+            "anchor": 0.55,
+            "dy": -34
+          },
+          {
+            "i": 6,
+            "height": 229,
+            "anchor": 0.64,
+            "dy": 0
+          },
+          {
+            "i": 7,
+            "height": 229,
+            "anchor": 0.66,
+            "dy": 0
+          }
+        ]
+      }
+    ]
+  }
+]

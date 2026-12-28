@@ -1,0 +1,211 @@
+[
+  {
+    "input": "res://source/motion_v2/guard.png",
+    "cols": 4,
+    "rows": 2,
+    "threshold": 155,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/idle.png",
+        "preview": "res://.local/motion/idle.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 224
+          },
+          {
+            "i": 1,
+            "height": 227
+          },
+          {
+            "i": 0,
+            "height": 224
+          },
+          {
+            "i": 2,
+            "height": 217
+          },
+          {
+            "i": 3,
+            "height": 211
+          },
+          {
+            "i": 2,
+            "height": 217
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/crouch.png",
+        "preview": "res://.local/motion/crouch.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 224
+          },
+          {
+            "i": 4,
+            "height": 216
+          },
+          {
+            "i": 5,
+            "height": 205
+          },
+          {
+            "i": 6,
+            "height": 195
+          },
+          {
+            "i": 7,
+            "height": 183
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/rise.png",
+        "preview": "res://.local/motion/rise.png",
+        "frames": [
+          {
+            "i": 7,
+            "height": 183
+          },
+          {
+            "i": 6,
+            "height": 195
+          },
+          {
+            "i": 5,
+            "height": 205
+          },
+          {
+            "i": 4,
+            "height": 216
+          },
+          {
+            "i": 0,
+            "height": 224
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": "res://source/motion_v2/dash.png",
+    "cols": 4,
+    "rows": 2,
+    "threshold": 155,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/dash.png",
+        "preview": "res://.local/motion/dash.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 190
+          },
+          {
+            "i": 1,
+            "height": 182,
+            "anchor": 0.55,
+            "dy": -6
+          },
+          {
+            "i": 2,
+            "height": 173,
+            "anchor": 0.51
+          },
+          {
+            "i": 3,
+            "height": 193
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/retreat.png",
+        "preview": "res://.local/motion/retreat.png",
+        "frames": [
+          {
+            "i": 4,
+            "height": 197,
+            "anchor": 0.57
+          },
+          {
+            "i": 5,
+            "height": 189,
+            "anchor": 0.64,
+            "dy": -13
+          },
+          {
+            "i": 6,
+            "height": 188,
+            "anchor": 0.6
+          },
+          {
+            "i": 7,
+            "height": 195
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "input": "res://source/motion_v2/contacts.png",
+    "cols": 4,
+    "rows": 2,
+    "threshold": 155,
+    "strips": [
+      {
+        "output": "res://art/motion_v2/low_punch.png",
+        "preview": "res://.local/motion/low_punch.png",
+        "frames": [
+          {
+            "i": 0,
+            "height": 184,
+            "anchor": 0.61
+          },
+          {
+            "i": 1,
+            "height": 170,
+            "anchor": 0.48
+          },
+          {
+            "i": 2,
+            "height": 154,
+            "anchor": 0.293
+          },
+          {
+            "i": 3,
+            "height": 169,
+            "anchor": 0.5
+          }
+        ]
+      },
+      {
+        "output": "res://art/motion_v2/low_kick.png",
+        "preview": "res://.local/motion/low_kick.png",
+        "frames": [
+          {
+            "i": 4,
+            "height": 184,
+            "anchor": 0.61
+          },
+          {
+            "i": 5,
+            "height": 173,
+            "anchor": 0.4
+          },
+          {
+            "i": 6,
+            "height": 176,
+            "anchor": 0.238
+          },
+          {
+            "i": 7,
+            "height": 176,
+            "anchor": 0.47
+          }
+        ]
+      }
+    ]
+  }
+]
